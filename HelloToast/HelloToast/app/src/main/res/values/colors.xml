@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#4A148C</color>
+    <color name="colorPrimaryDark">#30004A</color>
+    <color name="colorAccent">#E91E63</color>
+
+    <color name="button_gray">#555555</color>
+    <color name="button_magenta">#E91E63</color>
+    <color name="button_green">#009688</color>
+    <color name="button_blue">#3F51B5</color>
+</resources>
